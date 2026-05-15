@@ -1,0 +1,5 @@
+include README.md
+include LICENSE
+recursive-include examples *.py
+recursive-include omniretargeting *.py
+recursive-include robot_models *.json *.md *.urdf

@@ -1,0 +1,178 @@
+{
+  "name": "booster_k1",
+  "urdf_path": "K1_22dof.urdf",
+  "joint_mapping": {
+    "L_Hip": "Left_Hip_Roll",
+    "R_Hip": "Right_Hip_Roll",
+    "Spine1": "Trunk",
+    "L_Knee": "Left_Shank",
+    "R_Knee": "Right_Shank",
+    "L_Ankle": "Left_Ankle_Cross",
+    "R_Ankle": "Right_Ankle_Cross",
+    "Head": "Head_2",
+    "L_Shoulder": "Left_Arm_2",
+    "R_Shoulder": "Right_Arm_2",
+    "L_Elbow": "Left_Arm_3",
+    "R_Elbow": "Right_Arm_3",
+    "L_Wrist": "left_hand_link",
+    "R_Wrist": "right_hand_link"
+  },
+  "active_source": "smplx",
+  "source": [
+    {
+      "name": "smplx",
+      "type": "smplx",
+      "adapter_options": {
+        "betas": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "default_pose_on_robot": "T-Pose"
+    }
+  ],
+  "height_estimation": {
+    "head_joint": "Head_2",
+    "foot_joints": [
+      "left_foot_link",
+      "right_foot_link"
+    ],
+    "head_top_offset": 0.12
+  },
+  "base_orientation": {
+    "pelvis": "Pelvis",
+    "left_hip": "L_Hip",
+    "right_hip": "R_Hip",
+    "spine": "Spine1"
+  },
+  "retargeting": {
+    "collision_detection_threshold": 0.1,
+    "terrain_sample_points": 100,
+    "penetration_resolver": "hard_constraint",
+    "foot_stabilization": {
+      "enabled": true,
+      "clearance": 0.01,
+      "surface_clearance": 0.005,
+      "contact_clearance": 0.04,
+      "contact_vertical_speed": 0.18,
+      "min_contact_frames": 3,
+      "anchor_frames": 3,
+      "xy_correction_gain": 1.0,
+      "xy_smoothing_window": 5,
+      "z_smoothing_window": 5,
+      "contact_point_height_band": 0.01,
+      "max_xy_correction": 0.08,
+      "max_surface_correction": 0.08,
+      "surface_iterations": 4,
+      "wall_red_axis_only": true,
+      "wall_normal_z_threshold": 0.35,
+      "wall_x_dominance_threshold": 0.5
+    }
+  },
+  "link_offset_config": {
+    "Left_Hip_Roll": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Right_Hip_Roll": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Trunk": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Left_Shank": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Right_Shank": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Left_Ankle_Cross": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Right_Ankle_Cross": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Head_2": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Left_Arm_2": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Right_Arm_2": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Left_Arm_3": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Right_Arm_3": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "left_hand_link": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "right_hand_link": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "default_joint_positions": {
+    "T-Pose": {
+      "AAHead_yaw": 0.0,
+      "Head_pitch": 0.0,
+      "ALeft_Shoulder_Pitch": 0.0,
+      "Left_Shoulder_Roll": 0.0,
+      "Left_Elbow_Pitch": 0.0,
+      "Left_Elbow_Yaw": 0.0,
+      "ARight_Shoulder_Pitch": 0.0,
+      "Right_Shoulder_Roll": 0.0,
+      "Right_Elbow_Pitch": 0.0,
+      "Right_Elbow_Yaw": 0.0,
+      "Left_Hip_Pitch": 0.0,
+      "Left_Hip_Roll": 0.0,
+      "Left_Hip_Yaw": 0.0,
+      "Left_Knee_Pitch": 0.0,
+      "Left_Ankle_Pitch": 0.0,
+      "Left_Ankle_Roll": 0.0,
+      "Right_Hip_Pitch": 0.0,
+      "Right_Hip_Roll": 0.0,
+      "Right_Hip_Yaw": 0.0,
+      "Right_Knee_Pitch": 0.0,
+      "Right_Ankle_Pitch": 0.0,
+      "Right_Ankle_Roll": 0.0
+    }
+  }
+}
